@@ -1,0 +1,7 @@
+{
+  "projectId": "6bcc2d87-09c5-4eb0-a49c-ed24570cfd7f",
+  "name": "Mirena Vanel2",
+  "framework": "nextjs",
+  "region": "cdg",
+  "buildCommand": "pnpm build"
+}
